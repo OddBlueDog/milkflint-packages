@@ -1,0 +1,1 @@
+import{n as e}from"./options-D_BbL8A1.js";import{t}from"./load-ROxMCdma.js";var n={settings:()=>e([`wifi-driver`,`settings`],()=>t(`driver`))};export{n as t};

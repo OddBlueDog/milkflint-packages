@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="/demo/favicon.svg" type="image/svg+xml" />
+    <title>MilkFlint demo</title>
+    <script>
+      try {
+        Object.keys(localStorage).forEach(function (k) { if (k.indexOf('milkflint.') === 0) localStorage.removeItem(k); });
+      } catch (e) {}
+    </script>
+    <script>
+      // Apply the router's theme (as this browser last saw it) and this
+      // device's light/dark choice before first paint (no flash);
+      // src/lib/theme.ts keeps them in step from then on.
+      (function () {
+        var scheme = null;
+        var theme = null;
+        var css = null;
+        try {
+          scheme = localStorage.getItem('milkflint.theme');
+          theme = localStorage.getItem('milkflint.theme-id');
+          // the router's custom themes, as this browser last saw them
+          css = localStorage.getItem('milkflint.theme-css');
+        } catch (e) {}
+        if (css) {
+          var style = document.createElement('style');
+          style.id = 'mf-custom-themes';
+          style.textContent = css;
+          document.head.appendChild(style);
+        }
+        var dark = scheme === 'dark' || (scheme !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        var root = document.documentElement;
+        root.setAttribute('data-theme', theme && /^[a-z][a-z0-9-]*$/.test(theme) ? theme : 'honey-milk');
+        root.setAttribute('data-darkmode', dark ? 'true' : 'false');
+      })();
+    </script>
+    <script type="module" crossorigin src="/demo/assets/index-Dnhxe1nE.js"></script>
+    <link rel="modulepreload" crossorigin href="/demo/assets/schemas-C8W7JDum.js">
+    <link rel="modulepreload" crossorigin href="/demo/assets/preload-helper-zno-qiR6.js">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

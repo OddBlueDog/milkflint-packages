@@ -65,6 +65,14 @@ on [GitHub](https://github.com/AdguardTeam/AdGuardHome).
 source tarball, Makefile and its files, and a `SOURCE.txt` of hashes.
 MilkFlint is not made or endorsed by AdGuard; "AdGuard" is their trademark.
 
+## Demo
+
+`demo/` is MilkFlint's web interface built in its demo mode
+(`pnpm build:demo` in the tree's `ui/`): the real app with a pretend router
+in the browser, answering from a recording of MilkFlint's test VM, never
+a real router. What a visitor changes stays in their tab until they reload.
+It's served at [/demo/](https://milkflint-packages.pages.dev/demo/).
+
 ## Licences and source
 
 Each package keeps its own licence, which its metadata names

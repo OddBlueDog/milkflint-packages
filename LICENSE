@@ -8,5 +8,10 @@ others are GPL-2.0-or-later, GPL-3.0, Apache-2.0, or BSD-3-Clause-Clear
 (the mt76 drivers' firmware). Where to get their source: SOURCE.txt in each
 feed's folder.
 
+demo/ is MilkFlint's web interface (milkflint-ui, MIT, from MilkFlint's
+OpenWrt tree), built with its open-source libraries (React, Radix UI,
+TanStack, Lucide, Zod and others, under the MIT, ISC or Apache-2.0
+licence), and a recording of MilkFlint's test VM.
+
 This repository's own files (README.md, index.html, 404.html, logo.svg,
 feeds.tsv, LICENSE) are under the GPL-2.0: LICENSES/GPL-2.0.txt.
