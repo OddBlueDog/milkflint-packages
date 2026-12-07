@@ -1,0 +1,21 @@
+adguardhome 1.0.1-r1001: its release and source
+
+https://github.com/AdguardTeam/AdGuardHome/releases/tag/v1.0.1
+    the official Linux arm64 release packaged unchanged (adguardhome-1.0.1-linux-arm64.tar.gz,
+    sha256 65f64d207757b6335a79cae2c4de5576c61d42baefd09486dab4df8102ffd34e, the hash the Makefile pins: PKG_HASH)
+https://github.com/AdguardTeam/AdGuardHome/tree/v1.0.1
+    the matching upstream GPL-3.0 source at the tag this release was built from
+https://github.com/OddBlueDog/openwrt (package/milkflint/adguardhome)
+    how MilkFlint packages and installs it with OpenWrt's build system: the
+    Makefile and files/ here, at the MilkFlint release that ships it
+
+A copy of each is kept here:
+adguardhome-1.0.1-linux-arm64.tar.gz
+    the official release tarball as downloaded; sha256 65f64d207757b6335a79cae2c4de5576c61d42baefd09486dab4df8102ffd34e
+adguardhome-1.0.1-source.tar.gz
+    the source at v1.0.1, as https://github.com/AdguardTeam/AdGuardHome/archive/refs/tags/v1.0.1.tar.gz
+    served it when this version was added; sha256 4ebc7855bef72880b2aeb0fd0334dc9453160315e2703d218a2f9734986013aa
+Makefile, files/
+
+The package: packages/aarch64_cortex-a53/milkflint/adguardhome-1.0.1-r1001.apk, sha256
+3bc569c85aecb13ddc0fec595a4283ae402fa855fa97552fbf93d39ef231d161
