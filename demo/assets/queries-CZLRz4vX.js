@@ -1,0 +1,1 @@
+import{Dt as e,Y as t}from"./Combination-_0OItRR5.js";import{n}from"./options-DpOOrU3c.js";import{n as r,r as i}from"./api-UMt7_9AN.js";var a={crontab:()=>n([`schedules`,`crontab`],r)};function o(){let n=e();return t({mutationFn:({text:e,before:t})=>i(e,t),onSuccess:()=>n.invalidateQueries({queryKey:a.crontab().queryKey})})}export{o as n,a as t};

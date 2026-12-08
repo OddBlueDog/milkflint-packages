@@ -1,1 +1,0 @@
-import{a as e,d as t,u as n}from"./schemas-C8W7JDum.js";import{a as r}from"./ubus-FzU0R57G.js";async function i(i){return(await r(`milkflint.vpn`,`${i}_ports`,{},t({ports:e(n())}))).ports}export{i as t};
