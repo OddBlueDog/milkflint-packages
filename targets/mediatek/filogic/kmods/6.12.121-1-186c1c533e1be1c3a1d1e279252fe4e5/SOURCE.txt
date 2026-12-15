@@ -1,8 +1,8 @@
-MilkFlint 1.0.0b7
+MilkFlint 1.0.0b8 (also 1.0.0b7)
 Kernel 6.12.121~186c1c533e1be1c3a1d1e279252fe4e5-r1
 
 These kmods were built from:
-- MilkFlint's OpenWrt tree: https://github.com/OddBlueDog/openwrt/tree/24ec69f217ed
+- MilkFlint's OpenWrt tree: https://github.com/OddBlueDog/openwrt/tree/d05e74d2405c (tag milkflint-1.0.0b8)
   (OpenWrt with MilkFlint's kernel patches, mt76 Wi-Fi driver fork and
   packages)
 - Linux 6.12.121 from kernel.org, as that tree pins it
