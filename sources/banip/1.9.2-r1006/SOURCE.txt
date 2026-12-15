@@ -1,0 +1,13 @@
+banip 1.9.2-r1006: its source
+
+https://github.com/openwrt/packages/tree/40d6f1daaf7f/net/banip
+    upstream's own files at the openwrt/packages commit this version is
+    built from, unchanged (the -r number after the version is MilkFlint's own
+    build number, not upstream's)
+
+A copy is kept here: Makefile and files/ are MilkFlint's override folder,
+the files that build the package with OpenWrt's build system
+(https://github.com/OddBlueDog/openwrt, package/milkflint/banip).
+
+The package: packages/aarch64_cortex-a53/milkflint/banip-1.9.2-r1006.apk, sha256
+0eb7d4f346b827d9accdb09d0691e997b22f692433044e60253a6e33b548ba46
