@@ -1,1 +1,0 @@
-import{n as e}from"./options-DpOOrU3c.js";import{t}from"./load-8yfzmjwP.js";var n={settings:()=>e([`wifi-driver`,`settings`],()=>t(`driver`))};export{n as t};
