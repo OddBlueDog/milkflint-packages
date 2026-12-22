@@ -1,0 +1,3 @@
+# Pictures for posts elsewhere: not for search engines
+/i/*
+  X-Robots-Tag: noindex
