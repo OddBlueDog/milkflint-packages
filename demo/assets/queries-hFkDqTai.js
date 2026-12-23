@@ -1,0 +1,1 @@
+import{n as e,t}from"./options-CrGAZ1QZ.js";import{n,t as r}from"./api-CB_Qcx1H.js";var i={settings:()=>e([`sqm`,`settings`],n),rtt:e=>t([`sqm`,`rtt`,e],r,e)};export{i as t};

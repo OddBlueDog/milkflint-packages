@@ -1,0 +1,1 @@
+import{n as e,t}from"./options-CrGAZ1QZ.js";import{A as n,N as r,j as i,k as a}from"./model-CcPOab5d.js";var o={config:()=>e([`firewall`,`config`],r),counters:()=>t([`firewall`,`counters`],a,1e4),upnpMappings:()=>t([`firewall`,`upnp-mappings`],n,15e3),warnings:()=>t([`firewall`,`warnings`],i,6e4)};export{o as t};
