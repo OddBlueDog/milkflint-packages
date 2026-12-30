@@ -1,0 +1,11 @@
+banip 2.0.1-r1006: its source
+
+https://github.com/openwrt/packages/tree/fc54c67dce2c/net/banip
+    The OpenWrt package this build is based on. MilkFlint numbers its
+    revisions independently and includes changes for Multi-WAN.
+
+The Makefile and files/ here contain the source for this MilkFlint build
+(https://github.com/OddBlueDog/openwrt, package/milkflint/banip).
+
+The package: packages/aarch64_cortex-a53/milkflint/banip-2.0.1-r1006.apk, sha256
+a0f1f3598f03fbd467f6ae37469e8bdbc54da263f13b8294c1bca3cde6b5154f

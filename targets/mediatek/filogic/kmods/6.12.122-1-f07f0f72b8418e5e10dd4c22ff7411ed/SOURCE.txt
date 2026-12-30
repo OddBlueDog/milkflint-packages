@@ -1,0 +1,13 @@
+MilkFlint 1.0.0b12
+Kernel 6.12.122~f07f0f72b8418e5e10dd4c22ff7411ed-r1
+
+These kmods were built from:
+- MilkFlint's OpenWrt tree: https://github.com/OddBlueDog/openwrt/tree/54e0921a5571
+  (OpenWrt with MilkFlint's kernel patches, mt76 Wi-Fi driver fork and
+  packages)
+- Linux 6.12.122 from kernel.org, as that tree pins it
+- OpenWrt's package feeds at the commits in feeds.buildinfo
+
+config.buildinfo is the build's configuration and version.buildinfo
+OpenWrt's revision. Each package's licence is in its metadata
+(apk info -a <package>); most kmods are GPL-2.0-only, the Linux kernel's.
