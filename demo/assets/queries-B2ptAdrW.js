@@ -1,0 +1,1 @@
+import{l as e}from"./network-5gNv-u7D.js";import{n as t,t as n}from"./options-B4ph3gVi.js";import{n as r,t as i}from"./api-D3Z0Hhuv.js";var a={settings:()=>t([`vlans`,`settings`],r),live:()=>n([`vlans`,`live`],i,1e4),leases:()=>n([`vlans`,`leases`],e,3e4)};export{a as t};

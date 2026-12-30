@@ -1,0 +1,1 @@
+import{a as e,s as t}from"./options-B4ph3gVi.js";function n(n,r){return e(n,t,r)}export{n as t};

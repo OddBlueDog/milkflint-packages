@@ -1,0 +1,1 @@
+import{D as e,O as t,_ as n,o as r}from"./ubus-Dpx4x6YE.js";async function i(i){return(await r(`milkflint.vpn`,`${i}_ports`,{},t({ports:n(e())}))).ports}export{i as t};

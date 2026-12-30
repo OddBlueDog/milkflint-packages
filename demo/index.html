@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -12,19 +12,27 @@
       } catch (e) {}
     </script>
     <script>
-      // Apply the router's theme (as this browser last saw it) and this
-      // device's light/dark choice before first paint (no flash);
-      // src/lib/theme.ts keeps them in step from then on.
+      // Apply the router's theme (as this browser last saw it), this
+      // device's light/dark choice and the language it last showed before
+      // first paint (no flash); src/lib/theme.ts and src/i18n/language.ts
+      // keep them in step from then on.
       (function () {
         var scheme = null;
         var theme = null;
         var css = null;
+        var locale = null;
         try {
           scheme = localStorage.getItem('milkflint.theme');
           theme = localStorage.getItem('milkflint.theme-id');
           // the router's custom themes, as this browser last saw them
           css = localStorage.getItem('milkflint.theme-css');
+          locale = localStorage.getItem('milkflint.locale');
         } catch (e) {}
+        if (locale && /^[a-zA-Z]{2,3}(-[a-zA-Z0-9]{2,8})*$/.test(locale)) {
+          document.documentElement.lang = locale;
+          // right to left for Arabic, Hebrew, Persian, Urdu and the like
+          if (/^(ar|he|fa|ur|ps|yi|dv|ckb|sd|ug)(-|$)/.test(locale)) document.documentElement.dir = 'rtl';
+        }
         if (css) {
           var style = document.createElement('style');
           style.id = 'mf-custom-themes';
@@ -37,28 +45,32 @@
         root.setAttribute('data-darkmode', dark ? 'true' : 'false');
       })();
     </script>
-    <script type="module" crossorigin src="/demo/assets/index-JCAjVpVc.js"></script>
-    <link rel="modulepreload" crossorigin href="/demo/assets/ubus-wAruPiNw.js">
-    <link rel="modulepreload" crossorigin href="/demo/assets/api-DwnRDXFi.js">
-    <link rel="modulepreload" crossorigin href="/demo/assets/sample-sensors-BO2P2dU0.js">
+    <script type="module" crossorigin src="/demo/assets/index-BnIzfDiC.js"></script>
+    <link rel="modulepreload" crossorigin href="/demo/assets/core-DlHDLTPR.js">
+    <link rel="modulepreload" crossorigin href="/demo/assets/ubus-Dpx4x6YE.js">
+    <link rel="modulepreload" crossorigin href="/demo/assets/api-BCyrswvv.js">
+    <link rel="modulepreload" crossorigin href="/demo/assets/sample-sensors-ifRian0J.js">
     <link rel="modulepreload" crossorigin href="/demo/assets/react-yIOJJ3r4.js">
-    <link rel="modulepreload" crossorigin href="/demo/assets/format-BK1SQyBP.js">
-    <link rel="modulepreload" crossorigin href="/demo/assets/connections-C27ZMztl.js">
-    <link rel="modulepreload" crossorigin href="/demo/assets/uci-Ct0rUQHq.js">
-    <link rel="modulepreload" crossorigin href="/demo/assets/schemas-Bizvoadb.js">
-    <link rel="modulepreload" crossorigin href="/demo/assets/network-DbqhfSq_.js">
-    <link rel="modulepreload" crossorigin href="/demo/assets/system-txWMgqyS.js">
-    <link rel="modulepreload" crossorigin href="/demo/assets/reservations-DNox62x_.js">
-    <link rel="modulepreload" crossorigin href="/demo/assets/networks-DpFl1o8j.js">
-    <link rel="modulepreload" crossorigin href="/demo/assets/sections-BTlFG4Q9.js">
-    <link rel="modulepreload" crossorigin href="/demo/assets/sections-BSynN5qE.js">
-    <link rel="modulepreload" crossorigin href="/demo/assets/sections-CMCenWLz.js">
-    <link rel="modulepreload" crossorigin href="/demo/assets/model-dnrloZOi.js">
-    <link rel="modulepreload" crossorigin href="/demo/assets/vpn-running-5NMwY2Uz.js">
+    <link rel="modulepreload" crossorigin href="/demo/assets/utils-CTZCQ2yf.js">
+    <link rel="modulepreload" crossorigin href="/demo/assets/jsx-runtime-GUstRb9F.js">
+    <link rel="modulepreload" crossorigin href="/demo/assets/i18n-ByxrX_uD.js">
+    <link rel="modulepreload" crossorigin href="/demo/assets/format-vmwfZt3o.js">
+    <link rel="modulepreload" crossorigin href="/demo/assets/connections-DK7rRKRt.js">
+    <link rel="modulepreload" crossorigin href="/demo/assets/uci-Bi_Oj78i.js">
+    <link rel="modulepreload" crossorigin href="/demo/assets/sections-DA_91oo8.js">
+    <link rel="modulepreload" crossorigin href="/demo/assets/networks-fddr3fRV.js">
+    <link rel="modulepreload" crossorigin href="/demo/assets/sections-CbZcdm3Y.js">
+    <link rel="modulepreload" crossorigin href="/demo/assets/vpn-running-wCeWc7Hp.js">
+    <link rel="modulepreload" crossorigin href="/demo/assets/schemas-CBs4mae-.js">
+    <link rel="modulepreload" crossorigin href="/demo/assets/network-5gNv-u7D.js">
+    <link rel="modulepreload" crossorigin href="/demo/assets/system-D5XnhaAs.js">
+    <link rel="modulepreload" crossorigin href="/demo/assets/reservations-Cv3kj6dj.js">
+    <link rel="modulepreload" crossorigin href="/demo/assets/zones-BCsPUPFg.js">
+    <link rel="modulepreload" crossorigin href="/demo/assets/sections-CB3T6JmM.js">
+    <link rel="modulepreload" crossorigin href="/demo/assets/model-Dp9Px4Eb.js">
     <link rel="modulepreload" crossorigin href="/demo/assets/owned-BMjkSPBg.js">
     <link rel="modulepreload" crossorigin href="/demo/assets/ip-prefix-B3EWVMch.js">
-    <link rel="modulepreload" crossorigin href="/demo/assets/api-BNFD-953.js">
-    <link rel="modulepreload" crossorigin href="/demo/assets/preload-helper-zno-qiR6.js">
+    <link rel="modulepreload" crossorigin href="/demo/assets/api-DkvOSwRj.js">
   </head>
   <body>
     <div id="root"></div>
